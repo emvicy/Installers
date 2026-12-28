@@ -54,7 +54,7 @@ $xDdev start;
 
 ## install a primary module named "$sModuleName"
 $xDdev exec "php emvicy";
-$xDdev exec "php emvicy module:add $sModuleName primary";
+$xDdev exec "php emvicy make:module $sModuleName primary";
 $xDdev exec "php emvicy";
 
 #-----------------------------------------------------------------------------------------------------------------------
