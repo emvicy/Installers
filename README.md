@@ -3,15 +3,15 @@
 
 ## Overview
 
-- [Emvicy2 `ddev`](#emvicy2ddev)
+- [Emvicy3 `ddev`](#Emvicy3ddev)
 
 ---
 
-## Emvicy2 `ddev` <a id="emvicy2ddev"></a>
+## Emvicy3 `ddev` <a id="Emvicy3ddev"></a>
 
-_🛈 This command installs Emvicy2 at the location where it gets called and configures and runs it as a ddev project._  
+_🛈 This command installs Emvicy3 at the location where it gets called and configures and runs it as a ddev project._  
 ~~~bash
-bash <(curl -s https://raw.githubusercontent.com/emvicy/Installers/refs/heads/main/Emvicy_2.x_ddev.sh);
+bash <(curl -s https://raw.githubusercontent.com/emvicy/Installers/refs/heads/main/Emvicy_3.x_ddev.sh);
 ~~~
 
 A bash prompt will ask for:
@@ -26,16 +26,16 @@ A bash prompt will ask for:
 
 **Example**
 
-_Module Name=`Foo`, Project Name=`Emvicy_2.x_Foo`_  
+_Module Name=`Foo`, Project Name=`Emvicy_3.x_Foo`_  
 ~~~
-Emvicy_2.x_Foo
+Emvicy_3.x_Foo
     application
     config
     modules
         Foo
     public
 ~~~
-- will be at least callable via ddev like `https://emvicy-2.x-foo.ddev.site`
+- will be at least callable via ddev like `https://emvicy-3.x-foo.ddev.site`
 
 **Includes**
 
@@ -57,3 +57,12 @@ Emvicy_2.x_Foo
 - curl
 
 Find out more about <a href="https://ddev.com/" target="_blank">ddev</a> and how to install. If you are not yet familiar with this great tool, I highly recommend that you take a look at it. It will make your development much easier.
+
+---
+
+## Emvicy2 `ddev` <a id="Emvicy2ddev"></a>
+
+_🛈 This command installs Emvicy2 at the location where it gets called and configures and runs it as a ddev project._
+~~~bash
+bash <(curl -s https://raw.githubusercontent.com/emvicy/Installers/refs/heads/main/Emvicy_2.x_ddev.sh);
+~~~
